@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # oeis-a389713-lean
 
 Standalone zero-import Lean `4.37.1` proof of exact growth bounds, gap parity, and kernel-verified 15-term prefix for [OEIS A389713](https://oeis.org/A389713) ([google-deepmind/formal-conjectures#12848](https://github.com/google-deepmind/formal-conjectures/pull/12848)):
